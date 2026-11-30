@@ -104,3 +104,15 @@ h2{font-size:clamp(30px,3.8vw,38px);line-height:1.15;font-weight:700;letter-spac
 .voet .ookvan .label{color:var(--grijs)}
 .voet .ookvan a{display:inline-flex;align-items:center;gap:10px;padding:6px 0;font-weight:500;text-decoration:none}
 .voet .ookvan img{width:28px;height:28px;border-radius:7px}
+
+body{padding-bottom:84px}
+.appbalk{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--wit);border-top:1px solid var(--lijn);box-shadow:0 -6px 20px rgba(43,46,36,.1)}
+.appbalk .kader{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.appbalk .badge{display:block;height:40px;width:auto}
+.appbalk .appicoon{display:block;width:44px;height:44px;border-radius:10px}
+@media (max-width:640px){
+  body{padding-bottom:72px}
+  .appbalk .kader{padding-top:10px;padding-bottom:10px}
+  .appbalk .badge{height:34px}
+  .appbalk .appicoon{width:38px;height:38px;border-radius:9px}
+}
